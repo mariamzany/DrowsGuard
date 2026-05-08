@@ -1,0 +1,6 @@
+﻿  ConsoleApplication01.cpp
+  Generating code
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 12679 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  ConsoleApplication01.vcxproj -> C:\Users\maria\source\repos\ConsoleApplication01\x64\Release\ConsoleApplication01.exe
